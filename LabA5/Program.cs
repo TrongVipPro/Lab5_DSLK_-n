@@ -37,6 +37,33 @@ namespace LabA5
             evens.ShowList();
             Console.WriteLine("Danh sach chua so le:");
             odds.ShowList();
+            
+            Console.WriteLine("Nhap gia tri muon chen sau node nho nhat:");
+            if(int.TryParse(Console.ReadLine(),out int valAfterMin))
+            {
+                list.InsertXAfterMin(valAfterMin);
+                Console.WriteLine("danh sach sau khi chen:");
+                list.ShowList();
+            }
+
+            Console.WriteLine("Nhap gia tri muon chen truoc node lon nhat:");
+            if (int.TryParse(Console.ReadLine(), out int valBeforeMax))
+            {
+                list.InsertXAfterMin(valBeforeMax);
+                Console.WriteLine("danh sach sau khi chen:");
+                list.ShowList();
+            }
+            Console.WriteLine("Xóa phần tử đầu:");
+            list.RemoveFirst();
+            list.ShowList();
+
+            Console.WriteLine("Xóa phần tử cuối:");
+            list.RemoveLast();
+            list.ShowList();
+
+            Console.WriteLine("Sắp xếp tăng dần:");
+            list.Sort();
+            list.ShowList();
         }
             static void Main(string[] args)
             {
